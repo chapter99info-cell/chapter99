@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { setSeo } from '../lib/seo'
 import { Link } from 'react-router-dom'
 import { useTranslation } from '../cinematic/i18n/LanguageContext'
 import { ShopGlowGrid } from '../site/ShopGlowGrid'
@@ -103,7 +104,7 @@ const ownership = [
 ]
 
 function AboutInner() {
-  const { t } = useTranslation()
+  const { t, lang } = useTranslation()
   const [ownIndex, setOwnIndex] = useState(0)
   const current = ownership[ownIndex] ?? ownership[0]
   const goOwn = (dir: number) => {
@@ -111,11 +112,19 @@ function AboutInner() {
   }
 
   useEffect(() => {
-    document.title = t({
-      th: 'เกี่ยวกับ Chapter99 — พาร์ตเนอร์ดิจิทัลให้ร้านไทยในออสเตรเลีย',
-      en: 'About Chapter99 — digital partner for Thai shops in Australia',
+    setSeo({
+      title: t({
+        th: 'เกี่ยวกับ Chapter99 — พาร์ตเนอร์ดิจิทัลให้ร้านไทยในออสเตรเลีย',
+        en: 'About Chapter99 — digital partner for Thai shops in Australia',
+      }),
+      description: t({
+        th: 'Chapter99 ในซิดนีย์ ช่วยร้านไทยเรื่องภาพ เว็บ และงานประจำวันตามขอบเขตที่ตกลง',
+        en: 'Chapter99 in Sydney helps Thai shops with photos, websites and daily work within an agreed scope.',
+      }),
+      path: '/about',
+      lang,
     })
-  }, [t])
+  }, [t, lang])
 
   return (
     <main className="home-v2">

@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CHAPTER99 — ให้ร้านไทยในออสฯ ดูดีและขายได้จริง</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Anton = หัวข้ออังกฤษตัวหนาแคบ, Kanit = หัวข้อไทยตัวหนา, Sora/JetBrains Mono/IBM Plex Sans Thai = ตัวเนื้อหา -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kanit:wght@500;600;700&family=Sora:wght@200;300;400;600&family=JetBrains+Mono:wght@300;400;500;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ===================== TOKENS: ขาว-ดำ-น้ำเงินกรมท่า ===================== */
+:root{
+  --navy:#0B1F3A;--navy-2:#13294B;--navy-3:#1D3A66;--ink:#0A0A0A;--paper:#FFFFFF;--mist:#F3F5F8;
+  --text:var(--ink);--text-dim:rgba(10,10,10,.62);--text-dimmer:rgba(10,10,10,.45);
+  --line:rgba(10,10,10,.12);--line-strong:rgba(10,10,10,.28);
+  --fill-ghost:rgba(11,31,58,.06);--ghost-hover:rgba(11,31,58,.12);
+  --solid-bg:var(--navy);--solid-fg:#fff;--solid-hover:var(--navy-2);--accent:var(--navy);
+  --gutter:clamp(20px,5vw,100px);--ease:cubic-bezier(.16,1,.3,1);
+  --f-big:"Anton","Kanit",Impact,sans-serif;
+  --f-th:"Kanit","IBM Plex Sans Thai",sans-serif;
+  --f-body:"Sora","IBM Plex Sans Thai","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"JetBrains Mono","IBM Plex Sans Thai",ui-monospace,Menlo,monospace;
+}
+/* บล็อกพื้นเข้มใช้ token ชุดนี้ */
+.dark{--text:#fff;--text-dim:rgba(255,255,255,.7);--text-dimmer:rgba(255,255,255,.5);
+  --line:rgba(255,255,255,.16);--line-strong:rgba(255,255,255,.32);
+  --fill-ghost:rgba(255,255,255,.07);--ghost-hover:rgba(255,255,255,.14);
+  --solid-bg:#fff;--solid-fg:var(--navy);--solid-hover:#E6EBF2;--accent:#fff;color:var(--text)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--text);font-family:var(--f-body);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.menu-open{overflow:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:1px solid var(--accent);outline-offset:3px}
+.wrap{padding-left:var(--gutter);padding-right:var(--gutter)}
+.tag{font-family:var(--f-mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
+.tag::before{content:"";width:6px;height:6px;background:currentColor}
+.big{font-family:var(--f-big);font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+.th-big{font-family:var(--f-th);font-weight:600;line-height:1.15}
+
+/* ===================== BUTTONS ===================== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:0;cursor:pointer;
+  padding:18px 28px;font-family:var(--f-mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;
+  transition:background .25s,color .25s}
+.btn--solid{background:var(--solid-bg);color:var(--solid-fg)}.btn--solid:hover{background:var(--solid-hover)}
+.btn--ghost{background:var(--fill-ghost);color:var(--text)}.btn--ghost:hover{background:var(--ghost-hover)}
+.btn--line{border:1px solid var(--line-strong);background:transparent;color:var(--text)}.btn--line:hover{border-color:var(--text)}
+
+/* ===================== NAV ===================== */
+.nav{position:relative;z-index:60;display:flex;justify-content:space-between;align-items:center;gap:32px;padding-top:28px;padding-bottom:28px}
+.logo{font-family:var(--f-body);font-weight:300;font-size:clamp(20px,1.6vw,26px);letter-spacing:.16em;text-decoration:none}
+.nav__right{display:flex;align-items:center;gap:clamp(24px,3vw,56px)}
+.nav__links{display:flex;gap:clamp(20px,2.6vw,48px)}
+/* ---- Nav hover: พื้นหลังกระจกจาง + เส้นใต้ไล่สีวิ่งจากซ้าย + ตัวอักษรเปลี่ยนเป็นฟ้าอ่อน + ลอยขึ้นนิด ---- */
+.nav__links{gap:clamp(6px,1vw,16px)}
+.nav__links a{position:relative;font-family:var(--f-mono);font-size:13px;letter-spacing:.14em;text-decoration:none;
+  padding:10px 14px;color:rgba(255,255,255,.85);
+  transition:color .35s var(--ease),background .35s var(--ease),transform .35s var(--ease)}
+.nav__links a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;
+  background:linear-gradient(90deg,#7FB2FF,#fff);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.nav__links a:hover{color:#9CC4FF;background:rgba(255,255,255,.07);transform:translateY(-2px)}
+.nav__links a:hover::after{transform:scaleX(1)}
+/* ---- ปุ่ม "คุยกับเรา": พื้นขาวกวาดจากซ้าย → ตัวอักษรเปลี่ยนเป็นกรมท่า + ลูกศรเด้งขึ้นขวา + เงาเรืองฟ้า ---- */
+.nav__right>.btn--line{position:relative;overflow:hidden;isolation:isolate;
+  transition:color .4s var(--ease),border-color .4s,box-shadow .4s,transform .4s var(--ease)}
+.nav__right>.btn--line::before{content:"";position:absolute;inset:0;z-index:-1;background:#fff;
+  transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.nav__right>.btn--line .arr{display:inline-block;transition:transform .4s var(--ease)}
+.nav__right>.btn--line:hover{color:var(--navy);border-color:#fff;transform:translateY(-2px);
+  box-shadow:0 10px 30px -8px rgba(127,178,255,.55)}
+.nav__right>.btn--line:hover::before{transform:scaleX(1)}
+.nav__right>.btn--line:hover .arr{transform:translate(3px,-3px) scale(1.15)}
+.toggle{display:none;position:relative;width:44px;height:44px;background:none;border:0;cursor:pointer}
+.toggle span{position:absolute;left:50%;width:22px;height:1px;background:var(--text);transform:translateX(-50%);transition:transform .45s var(--ease),opacity .25s,top .45s var(--ease)}
+.toggle span:nth-child(1){top:16px}.toggle span:nth-child(2){top:22px}.toggle span:nth-child(3){top:28px}
+.toggle.is-active span:nth-child(1){top:22px;transform:translateX(-50%) rotate(45deg)}
+.toggle.is-active span:nth-child(2){opacity:0}
+.toggle.is-active span:nth-child(3){top:22px;transform:translateX(-50%) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:50;background:rgba(11,31,58,.97);backdrop-filter:blur(24px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
+  clip-path:circle(3% at calc(100% - 42px) 42px);opacity:0;pointer-events:none;transition:clip-path .7s var(--ease),opacity .45s}
+.mmenu.is-open{clip-path:circle(150% at calc(100% - 42px) 42px);opacity:1;pointer-events:auto}
+.mmenu a{font-family:var(--f-th);font-size:26px;text-decoration:none;opacity:0;transform:translateY(16px);transition:opacity .4s,transform .5s var(--ease)}
+.mmenu.is-open a{opacity:1;transform:none;transition-delay:calc(180ms + var(--i)*70ms)}
+
+/* ===================== 1) HERO: หัวใหญ่ + แถบรูปผลงาน ===================== */
+.hero{background:var(--navy) radial-gradient(ellipse at 15% 30%,var(--navy-3) 0%,var(--navy) 55%,#050D1A 100%);overflow:hidden}
+.hero__top{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(24px,4vw,80px);align-items:end;padding-top:clamp(30px,5vw,80px);padding-bottom:clamp(40px,5vw,70px)}
+.hero h1{font-size:clamp(64px,10.5vw,190px)}
+.hero h1 em{font-style:normal;-webkit-text-stroke:1.5px #fff;color:transparent}
+.hero__side p{color:var(--text-dim);font-size:16px;line-height:1.7;margin:18px 0 26px;max-width:36ch}
+.hero__side .th-lead{font-family:var(--f-th);font-weight:500;font-size:clamp(20px,1.6vw,26px);color:#fff;line-height:1.35}
+.hero__cta{display:flex;gap:12px;flex-wrap:wrap}
+/* แถบรูปผลงาน: เลื่อนแนวนอน (scroll-snap) — รูปจาก /mockup/media/web */
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--gutter) clamp(50px,6vw,90px);scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.work{flex:0 0 clamp(240px,22vw,340px);scroll-snap-align:start;position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--navy-2)}
+.work .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;color:rgba(255,255,255,.4);text-transform:uppercase;
+  background:linear-gradient(160deg,#2a4775 0%,#13294B 60%,#0B1F3A 100%);transition:transform .8s var(--ease)}
+.work:hover .ph{transform:scale(1.05)}
+.work .meta{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(to top,rgba(5,13,26,.85),transparent)}
+.work .meta b{font-family:var(--f-th);font-weight:500;font-size:20px;display:block}
+.work .meta span{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--text-dim);text-transform:uppercase}
+.work--you{background:#fff;color:var(--navy);display:flex;flex-direction:column;justify-content:space-between;padding:24px;text-decoration:none}
+.work--you .big{font-size:56px}
+.strip-ctrl{display:flex;gap:8px;justify-content:flex-end;padding:0 var(--gutter) 24px}
+.strip-ctrl button{width:44px;height:44px;border:1px solid var(--line-strong);background:none;color:#fff;cursor:pointer;font-size:16px}
+.strip-ctrl button:hover{background:var(--fill-ghost)}
+
+/* ===================== 2) โลโก้ลูกค้า + ตัวเลข ===================== */
+.logos{display:flex;align-items:center;gap:clamp(24px,4vw,64px);padding-top:34px;padding-bottom:34px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.logos .tag{flex:0 0 auto;color:var(--text-dimmer)}
+.logos span.l{flex:0 0 auto;font-family:var(--f-th);font-weight:600;font-size:clamp(16px,1.3vw,20px);color:var(--text-dimmer);letter-spacing:.02em;white-space:nowrap;transition:color .25s}
+.logos span.l:hover{color:var(--navy)}
+.stats{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:clamp(16px,2vw,32px);padding-top:clamp(60px,7vw,110px);padding-bottom:clamp(60px,7vw,110px);align-items:end}
+.stats h2{font-size:clamp(28px,2.6vw,42px)}
+.stat{border-top:2px solid var(--navy);padding-top:18px}
+.stat .num{font-family:var(--f-big);font-size:clamp(56px,6vw,110px);line-height:.9;color:var(--navy)}
+.stat p{color:var(--text-dim);font-size:14px;margin-top:10px;line-height:1.6}
+
+/* ===================== ส่วนทั่วไป ===================== */
+.sec{padding-top:clamp(80px,9vw,150px);padding-bottom:clamp(80px,9vw,150px);border-top:1px solid var(--line)}
+.sec__head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,72px)}
+.sec__head h2{font-size:clamp(40px,5.4vw,96px)}
+.sec__head p{color:var(--text-dim);max-width:40ch;line-height:1.7}
+.mist{background:var(--mist)}
+
+/* Solutions rows */
+.rows{list-style:none;border-top:1px solid var(--line)}
+.rows li{border-bottom:1px solid var(--line)}
+.rows a{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:24px;padding:clamp(22px,2.2vw,34px) 0;text-decoration:none;transition:padding .45s var(--ease),color .25s}
+.rows a:hover{padding-left:16px;color:var(--navy)}
+.rows .n{font-family:var(--f-mono);font-size:12px;letter-spacing:.18em;color:var(--navy)}
+.rows .t{font-family:var(--f-th);font-weight:500;font-size:clamp(22px,2.2vw,36px)}
+.rows .d{font-size:14px;color:var(--text-dim);margin-top:4px}
+.rows .arr{font-family:var(--f-mono);color:var(--navy)}
+
+/* ===================== 3) กลุ่มลูกค้า: ธุรกิจต่างกัน ปัญหาเดียวกัน ===================== */
+.aud{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.aud__item{background:var(--paper);padding:clamp(26px,3vw,48px);display:flex;gap:20px;transition:background .3s}
+.aud__item:hover{background:var(--mist)}
+.aud__ico{flex:0 0 48px;height:48px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--f-mono);font-size:13px}
+.aud__item h3{font-family:var(--f-th);font-weight:500;font-size:22px;margin-bottom:8px}
+.aud__item p{color:var(--text-dim);font-size:15px;line-height:1.7}
+.aud__item .fix{display:block;margin-top:12px;font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;color:var(--navy)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px)}
+.step{background:var(--paper);padding:clamp(26px,3vw,44px);border:1px solid var(--line)}
+.step .big{font-size:64px;color:var(--navy)}
+.step h3{font-family:var(--f-th);font-weight:500;font-size:24px;margin:16px 0 10px}
+.step p{color:var(--text-dim);line-height:1.7}
+
+/* ===================== รีวิว ===================== */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px)}
+.rev{border:1px solid var(--line);padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:22px;background:var(--paper)}
+.rev--hi{background:var(--navy)}
+.rev q{font-family:var(--f-th);font-weight:500;font-size:clamp(18px,1.4vw,22px);line-height:1.5;quotes:"“" "”"}
+.rev .who{display:flex;align-items:center;gap:14px;margin-top:auto}
+.rev .av{width:48px;height:48px;background:var(--mist);display:grid;place-items:center;font-family:var(--f-mono);font-size:12px;color:var(--navy)}
+.rev--hi .av{background:rgba(255,255,255,.12);color:#fff}
+.rev .who b{display:block;font-weight:400}
+.rev .who span{font-size:13px;color:var(--text-dim)}
+.note{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:#B42318;text-transform:uppercase;margin-top:18px}
+
+/* Pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.plan{background:var(--paper);padding:clamp(28px,3vw,52px);display:flex;flex-direction:column;gap:14px}
+.plan--hi{background:var(--navy)}
+.plan .name{font-family:var(--f-mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--text-dim)}
+.plan .price{font-family:var(--f-big);font-size:clamp(56px,5vw,88px);line-height:1}
+.plan .sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;color:var(--text-dim)}
+.plan p{color:var(--text-dim);line-height:1.7;flex:1;margin:10px 0 18px}
+.plan .btn{width:100%;letter-spacing:.06em;white-space:nowrap}
+.plan .feats{list-style:none;display:flex;flex-direction:column;gap:8px;margin:0 0 4px;padding:0;font-size:15px;line-height:1.5;color:var(--text-dim)}
+.plan-note{margin-top:22px;padding:16px 18px;border:1px dashed var(--line-strong);font-size:15px;line-height:1.6;color:var(--text-dim)}
+.inbox-link{display:inline-block;margin-top:12px;font-size:15px;color:var(--text-dim);text-underline-offset:3px}
+.inbox-link:hover{color:var(--text)}
+.fine{font-size:13px;color:var(--text-dimmer);margin-top:20px}
+
+/* ===================== 4) FAQ + CTA ใหญ่ ===================== */
+.faq{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(30px,5vw,90px)}
+.faq__intro h2{font-size:clamp(44px,5.4vw,96px)}
+.faq__intro p{color:var(--text-dim);margin:18px 0 26px;line-height:1.7}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-family:var(--f-th);font-weight:500;font-size:clamp(17px,1.3vw,21px)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{flex:0 0 36px;height:36px;border:1px solid var(--line-strong);display:grid;place-items:center;font-style:normal;transition:transform .4s var(--ease),background .25s,color .25s}
+.qa details[open] summary i{transform:rotate(45deg);background:var(--navy);color:#fff;border-color:var(--navy)}
+.qa details[open] summary{color:var(--navy)}
+.qa .a{padding:0 56px 26px 0;color:var(--text-dim);line-height:1.8}
+.cta-big{margin:0 var(--gutter);background:var(--navy) radial-gradient(ellipse at 85% 20%,var(--navy-3),var(--navy) 60%);padding:clamp(40px,6vw,100px);display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end;position:relative;overflow:hidden}
+.cta-big h2{font-size:clamp(52px,7.5vw,140px)}
+.cta-big .th{font-family:var(--f-th);font-weight:500;font-size:clamp(20px,1.6vw,26px);margin-bottom:12px}
+.cta-big p{color:var(--text-dim);line-height:1.7;margin-bottom:26px}
+
+/* Footer ใหญ่ */
+.foot{margin-top:clamp(70px,8vw,130px);background:var(--ink);padding-top:clamp(60px,7vw,110px)}
+.foot__big{font-size:clamp(44px,7vw,130px);max-width:14ch}
+.foot__cols{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;padding-top:60px;padding-bottom:50px;border-bottom:1px solid var(--line)}
+.foot__cols h4{font-family:var(--f-mono);font-weight:400;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--text-dimmer);margin-bottom:16px}
+.foot__cols a{display:block;text-decoration:none;color:var(--text-dim);margin-bottom:10px;font-size:15px}
+.foot__cols a:hover{color:#fff}
+.foot__bar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;padding-bottom:28px;font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-dimmer)}
+
+/* ===================== Scroll reveal (เบา ๆ) ===================== */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width:1000px){
+  .hero__top,.faq,.cta-big{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr)}.stats h2{grid-column:1/-1}
+  .reviews,.steps,.plans{grid-template-columns:1fr}
+  .foot__cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){.nav__links,.nav__right>.btn{display:none}.toggle{display:block}}
+@media (min-width:901px){.mmenu{display:none}}
+@media (max-width:640px){
+  .aud{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .rows a{grid-template-columns:40px 1fr auto;gap:14px}
+  .qa .a{padding-right:0}
+  .cta-big{margin:0}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}.rv{opacity:1;transform:none}}
+
+/* ===================== อ่านง่ายสำหรับผู้ใหญ่ (override) =====================
+   - ปุ่มและเมนูใช้ฟอนต์ไทย Kanit ตัวใหญ่ ไม่ห่างตัวอักษร
+   - ตัวหนังสือเนื้อหาอย่างน้อย 17px, ตัวเล็กสุด 14px
+   - เพิ่มความเข้มสีตัวหนังสือรอง ให้ตัดกับพื้นชัดขึ้น */
+:root{--text-dim:rgba(10,10,10,.78);--text-dimmer:rgba(10,10,10,.62)}
+.dark{--text-dim:rgba(255,255,255,.85);--text-dimmer:rgba(255,255,255,.7)}
+body{font-size:17px;font-weight:400}
+/* ปุ่ม: กลับไปใช้สไตล์เดิม (ตัวพิมพ์ดีด ตัวใหญ่ ห่างตัวอักษร) แต่หนาและใหญ่ขึ้นให้อ่านง่าย */
+.btn{font-family:var(--f-mono);font-weight:700;font-size:clamp(16px,1.15vw,18px);letter-spacing:.14em;text-transform:uppercase;padding:18px 30px;min-height:58px}
+.nav__links a{font-family:var(--f-th);font-weight:500;font-size:17px;letter-spacing:.02em}
+.tag{font-size:14px;letter-spacing:.12em}
+.hero__side p,.aud__item p,.step p,.plan p,.faq__intro p,.cta-big p,.sec__head p{font-size:18px;line-height:1.75}
+.work .meta span{font-family:var(--f-th);font-size:15px;letter-spacing:.02em;text-transform:none}
+.work .ph{font-size:13px}
+.stat p{font-size:17px}
+.rows .n{font-size:15px}
+.rows .d{font-size:17px}
+.aud__ico{font-size:16px}
+.aud__item .fix{font-family:var(--f-th);font-weight:500;font-size:17px;letter-spacing:0}
+.rev .who b{font-size:17px}.rev .who span{font-size:15px}
+.note{font-family:var(--f-th);font-size:15px;letter-spacing:0;text-transform:none}
+.plan .name{font-size:15px;letter-spacing:.12em}
+.plan .sub{font-family:var(--f-th);font-size:17px;letter-spacing:0}
+.fine{font-size:15px}
+.qa summary{font-size:clamp(19px,1.4vw,22px)}
+.qa .a{font-size:18px}
+.foot__cols h4{font-size:14px;letter-spacing:.12em}
+.foot__cols a{font-size:17px}
+.foot__bar{font-family:var(--f-th);font-size:14px;letter-spacing:.04em;text-transform:none}
+.mmenu a{font-size:28px}
+
+/* ===================== ลูกเล่นโชว์ผลงาน =====================
+   1) การ์ดเอียง 3D ตามเมาส์ + แสงสะท้อนวิ่งตามเมาส์
+   2) ชี้แล้วข้อความเลื่อนขึ้น โชว์ "ดูผลงาน →" + กรอบเรืองฟ้า
+   3) การ์ดอื่นจางลง ให้การ์ดที่ชี้เด่น
+   4) เคอร์เซอร์วงกลม "ลาก / ดู" + ลากเมาส์เพื่อเลื่อนแถบได้
+   5) แถบความคืบหน้าใต้แถบผลงาน */
+.strip{perspective:1200px;cursor:none}
+.strip.dragging{scroll-snap-type:none;cursor:grabbing}
+.work{transform-style:preserve-3d;transition:transform .5s var(--ease),opacity .4s,box-shadow .5s,filter .4s;will-change:transform}
+.strip:hover .work:not(:hover){opacity:.55;filter:saturate(.6)}
+.work:hover{box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(156,196,255,.6)}
+.work .glare{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;mix-blend-mode:soft-light;
+  background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.75),transparent 55%)}
+.work:hover .glare{opacity:1}
+.work .meta{transition:transform .5s var(--ease)}
+.work .meta::after{content:"ดูผลงาน →";display:block;margin-top:10px;font-family:var(--f-mono);font-weight:700;font-size:15px;letter-spacing:.12em;color:#9CC4FF;
+  opacity:0;transform:translateY(10px);transition:opacity .4s,transform .5s var(--ease)}
+.work:hover .meta::after{opacity:1;transform:none}
+.work--you .meta::after{display:none}
+.strip-progress{height:2px;background:rgba(255,255,255,.15);margin:0 var(--gutter) 40px;position:relative;overflow:hidden}
+.strip-progress i{position:absolute;inset:0;background:linear-gradient(90deg,#7FB2FF,#fff);transform-origin:left;transform:scaleX(.2);transition:transform .2s}
+.cursor{position:fixed;left:0;top:0;z-index:100;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;
+  background:#fff;color:var(--navy);display:grid;place-items:center;font-family:var(--f-mono);font-weight:700;font-size:14px;letter-spacing:.12em;
+  pointer-events:none;transform:scale(0);transition:transform .35s var(--ease);mix-blend-mode:normal}
+.cursor.show{transform:scale(1)}
+.cursor.press{transform:scale(.8)}
+
+/* ===================== ลูกเล่นเมาส์คลิก =====================
+   - คลื่นวงกลม (ripple) กระจายจากจุดที่คลิก บนปุ่ม/การ์ด/เมนู
+   - ปุ่มยุบลงนิดตอนกด แล้วเด้งกลับ */
+.btn,.work,.nav__links a,.qa summary,.rows a{position:relative;overflow:hidden}
+.btn:active{transform:scale(.96)}
+.ripple{position:absolute;border-radius:50%;pointer-events:none;transform:scale(0);opacity:.45;
+  background:currentColor;animation:ripple .7s var(--ease) forwards}
+@keyframes ripple{to{transform:scale(1);opacity:0}}
+/* วงแหวนเล็ก ๆ ตรงจุดคลิก ทั่วทั้งหน้า */
+.click-ring{position:fixed;z-index:101;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:2px solid #7FB2FF;
+  pointer-events:none;animation:ring .6s var(--ease) forwards}
+@keyframes ring{from{transform:scale(.2);opacity:1}to{transform:scale(1.6);opacity:0}}
+@media (hover:none){.strip{cursor:auto}.cursor{display:none}.strip:hover .work:not(:hover){opacity:1;filter:none}}
+@media (prefers-reduced-motion:reduce){.ripple,.click-ring{display:none}.work{transform:none!important}}
+
+/* ===================== ภาพ Cover (ไฟล์ในโปรเจกต์ /mockup/media/web — ย่อเป็น WebP แล้ว) =====================
+   วางภาพไว้ใต้ชั้นไล่สีกรมท่า ให้ตัวหนังสือขาวอ่านง่าย — ถ้าภาพโหลดไม่ได้ จะเหลือพื้นกรมท่าเดิม */
+:root{--cover-hero:url("/mockup/media/web/hero-sydney.webp");--cover-cta:url("/mockup/media/web/cta-spa.webp");--cover-foot:url("/mockup/media/web/foot-sydney.webp");--cover-band:url("/mockup/media/web/band-sydney.webp")}
+.hero{background:
+  linear-gradient(100deg,rgba(11,31,58,.94) 0%,rgba(11,31,58,.78) 45%,rgba(11,31,58,.55) 100%),
+  linear-gradient(to bottom,rgba(5,13,26,.35),rgba(5,13,26,.85)),
+  var(--cover-hero) center/cover no-repeat,var(--navy)}
+.cta-big{background:
+  linear-gradient(90deg,rgba(11,31,58,.95) 0%,rgba(11,31,58,.8) 50%,rgba(11,31,58,.5) 100%),
+  var(--cover-cta) center/cover no-repeat,var(--navy)}
+.foot{background:linear-gradient(to bottom,rgba(10,10,10,.82),rgba(10,10,10,.97) 55%),var(--cover-foot) center top/cover no-repeat,var(--ink)}
+/* แถบภาพ Sydney: ทำงานทั่วออสเตรเลีย */
+.band{position:relative;min-height:clamp(320px,42vw,560px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;
+  background:linear-gradient(to top,rgba(11,31,58,.92) 0%,rgba(11,31,58,.35) 55%,rgba(11,31,58,.1) 100%),var(--cover-band) center/cover no-repeat,var(--navy-2)}
+.band__in{padding-top:60px;padding-bottom:clamp(40px,5vw,72px);width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.band h2{font-size:clamp(48px,7vw,130px)}
+.band p{font-family:var(--f-th);font-weight:500;font-size:clamp(19px,1.5vw,24px);max-width:26ch;line-height:1.5}
+@media (hover:hover){.band{background-attachment:scroll,fixed}}
+
+/* ===================== ไอคอน + วิดีโอ =====================
+   ไอคอน icons8 (PNG 50px) — บังคับเป็นสีขาวบนพื้นเข้ม / สีดำบนพื้นขาว ด้วย filter
+   ถ้าโหลดไม่ได้ ไอคอนจะถูกลบทิ้งเอง (onerror) ไม่ทิ้งรูปแตกไว้ */
+.ico{width:24px;height:24px;object-fit:contain;filter:brightness(0);flex:0 0 auto}
+.dark .ico,.aud__ico .ico{filter:brightness(0) invert(1)}
+.aud__ico .ico{width:26px;height:26px}
+.aud__ico .ico + .n{display:none}
+.step__ico{display:flex;align-items:center;gap:16px}
+.step__ico .ico{width:34px;height:34px;opacity:.85}
+.foot__cols a{display:flex;align-items:center;gap:12px}
+.foot__cols a .ico{width:20px;height:20px;opacity:.75;transition:opacity .25s,transform .35s var(--ease)}
+.foot__cols a:hover .ico{opacity:1;transform:translateX(3px)}
+.btn .ico{width:22px;height:22px}
+/* วิดีโอในการ์ดผลงาน: เล่นวนตลอด (ไม่มีเสียง) ซ้อนบนกล่อง placeholder */
+.work video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.work:hover video{transform:scale(1.06)}
+.work .live{position:absolute;top:14px;left:14px;z-index:2;font-family:var(--f-mono);font-weight:700;font-size:12px;letter-spacing:.14em;
+  background:rgba(11,31,58,.75);backdrop-filter:blur(6px);padding:6px 10px;display:flex;align-items:center;gap:6px}
+.work .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#7FB2FF;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+
+/* ===================== โลโก้ + ผลงานจริง + ภาพตัวอย่างตอนชี้โซลูชัน ===================== */
+.logo{display:inline-flex;align-items:center;gap:12px}
+.logo img{width:44px;height:44px;object-fit:cover;border-radius:8px;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+.work img.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .8s var(--ease)}
+.work:hover img.shot{transform:scale(1.06)}
+.work .meta{padding-top:70px;background:linear-gradient(to top,rgba(5,13,26,.96) 0%,rgba(5,13,26,.8) 55%,transparent 100%);z-index:1}
+/* โซลูชัน: ชี้แถวไหน ภาพตัวอย่างลอยตามเมาส์ */
+.sol-preview{position:fixed;left:0;top:0;z-index:90;width:320px;aspect-ratio:16/10;pointer-events:none;overflow:hidden;
+  box-shadow:0 30px 60px -20px rgba(11,31,58,.55);opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-3deg);
+  transition:opacity .35s,transform .5s var(--ease)}
+.sol-preview.show{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0)}
+.sol-preview img{width:100%;height:100%;object-fit:cover}
+@media (hover:none){.sol-preview{display:none}}
+
+/* ===================== ปรับสัดส่วน iPad / มือถือ =====================
+   iPad (641–1000px): ใช้พื้นที่กว้างให้คุ้ม — การ์ด 3 คอลัมน์, หัวข้อใหญ่ขึ้น
+   มือถือ (≤640px): ปุ่มเต็มความกว้าง, ตัวเลข 3 ช่องเรียงแถวเดียว, ตัวอักษรปุ่มไม่ล้น */
+.qa summary i{border-radius:50%}
+.logos{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.band{background:linear-gradient(to top,rgba(11,31,58,.88) 0%,rgba(11,31,58,.25) 60%,rgba(11,31,58,0) 100%),var(--cover-band) center/cover no-repeat,var(--navy-2)}
+@media (hover:none){.strip-ctrl{display:none}.strip{padding-top:8px}}
+@media (min-width:641px) and (max-width:1000px){
+  .hero h1{font-size:clamp(84px,12.5vw,130px)}
+  .hero__top{padding-top:20px;gap:28px}
+  .hero__side{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;align-items:start}
+  .hero__side .th-lead{grid-row:1/3}
+  .hero__side p:not(.th-lead){margin-top:0}
+  .hero__cta{grid-column:2}
+  .hero__cta .btn{flex:1 1 0;white-space:nowrap}
+  .steps,.reviews,.plans{grid-template-columns:repeat(3,1fr)}
+  .step{padding:26px 22px}.step .big{font-size:52px}
+  .plan{padding:28px 22px}
+  .plan .btn,.rev q{font-size:15px;letter-spacing:.08em}
+  .plan .btn{padding:16px 12px}
+  .sec__head h2{font-size:clamp(56px,8vw,80px)}
+  .foot__cols{grid-template-columns:repeat(3,1fr)}
+  .foot__cols>div:first-child{grid-column:1/-1;margin-bottom:10px}
+}
+@media (max-width:640px){
+  .hero h1{font-size:clamp(60px,18vw,92px)}
+  .hero__top{padding-top:16px;padding-bottom:36px}
+  .hero__cta{flex-direction:column}
+  .hero__cta .btn,.cta-big .btn,.faq__intro .btn{width:100%}
+  .btn{font-size:15px;letter-spacing:.08em;padding:16px 18px}
+  .work{flex-basis:78vw}
+  .stats{grid-template-columns:repeat(3,1fr);gap:14px;padding-top:56px;padding-bottom:56px}
+  .stats h2{grid-column:1/-1;font-size:26px}
+  .stat .num{font-size:52px}
+  .stat p{font-size:14px;line-height:1.45}
+  .sec{padding-top:72px;padding-bottom:72px}
+  .sec__head{margin-bottom:32px}
+  .sec__head h2{font-size:clamp(46px,13vw,64px)}
+  .aud__item{padding:24px 20px;gap:16px}
+  .step{padding:24px 20px}.step .big{font-size:48px}.step h3{margin:10px 0 6px}
+  .band{min-height:420px}
+  .band h2{font-size:clamp(54px,16vw,80px)}
+  .cta-big{padding:48px 22px}
+  .cta-big h2{font-size:clamp(48px,14vw,72px)}
+  .foot__big{font-size:clamp(40px,12vw,60px)}
+  .foot__cols{grid-template-columns:1fr 1fr;gap:28px 20px}
+  .foot__cols>div:first-child,.foot__cols>div:last-child{grid-column:1/-1}
+  .qa summary{padding:20px 0}
+}
+
+/* ===================== แบบเรียบง่าย: ภาพนำ ข้อความสั้น ===================== */
+.picks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pick{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;color:#fff;text-decoration:none;background:var(--navy)}
+.pick img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.pick::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,13,26,.9),rgba(5,13,26,.1) 55%)}
+.pick:hover img{transform:scale(1.07)}
+.pick__txt{position:absolute;left:20px;right:60px;bottom:20px;z-index:1}
+.pick__txt h3{font-family:var(--f-th);font-weight:600;font-size:clamp(20px,1.7vw,26px)}
+.pick__txt p{font-size:16px;opacity:.85;margin-top:4px}
+.pick__go{position:absolute;right:18px;bottom:20px;z-index:1;width:40px;height:40px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.5);transition:background .3s,color .3s}
+.pick:hover .pick__go{background:#fff;color:var(--navy)}
+.ssteps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sstep__img{position:relative;aspect-ratio:4/3;overflow:hidden;margin-bottom:18px}
+.sstep__img img{width:100%;height:100%;object-fit:cover}
+.sstep__img span{position:absolute;left:0;top:0;background:var(--navy);color:#fff;font-family:var(--f-big);font-size:34px;padding:6px 14px}
+.sstep h3{font-family:var(--f-th);font-weight:600;font-size:24px}
+.sstep p{color:var(--text-dim);font-size:18px;margin-top:4px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.tier{background:var(--paper);padding:clamp(26px,3vw,44px)}
+.tier--hi{background:var(--navy)}
+.tier span{font-family:var(--f-mono);font-size:14px;letter-spacing:.14em;color:var(--text-dim)}
+.tier b{display:block;font-family:var(--f-big);font-weight:400;font-size:clamp(52px,5vw,84px);line-height:1;margin:10px 0}
+.tier p{font-size:18px;color:var(--text-dim)}
+.tiers__foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px;font-size:17px;color:var(--text-dim)}
+@media (max-width:1000px){.picks{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+  .picks{grid-template-columns:1fr 1fr;gap:10px}.pick{aspect-ratio:4/5}.pick__txt{left:12px;right:12px;bottom:12px}.pick__txt p{font-size:14px}.pick__go{display:none}
+  .ssteps,.tiers{grid-template-columns:1fr}.sstep__img{aspect-ratio:16/9}
+  .tiers__foot .btn{width:100%}
+}
+
+/* ===================== หน้าย่อย (แบบร้าน / เครื่องมือ / วิธีทำงาน / แพ็กเกจ) ===================== */
+.phero{position:relative;min-height:clamp(420px,62vh,640px);display:flex;flex-direction:column;color:#fff;overflow:hidden;background:var(--navy)}
+.phero__bg{position:absolute;inset:0;z-index:0}
+.phero__bg img,.phero__bg video{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.08) translate(-1%,-1%)}}
+.phero::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(100deg,rgba(11,31,58,.95) 0%,rgba(11,31,58,.75) 45%,rgba(11,31,58,.25) 100%)}
+.phero>*{position:relative;z-index:1}
+.phero>.phero__bg{position:absolute;inset:0;z-index:0}
+.phero__in{margin-top:auto;padding-bottom:clamp(40px,6vw,80px)}
+.phero h1{font-size:clamp(56px,8vw,128px);margin:14px 0 10px}
+.phero p{font-family:var(--f-th);font-weight:500;font-size:clamp(19px,1.6vw,24px);max-width:30ch;line-height:1.5}
+.phero .hero__cta{margin-top:26px}
+/* แท็บหมวดแพ็กเกจ */
+.ptabs{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.ptabs__in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:12px;padding-bottom:12px}
+.ptab{flex:0 0 auto;display:flex;align-items:center;gap:10px;padding:10px 18px 10px 10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-family:var(--f-th);font-size:17px;font-weight:500;color:var(--ink);transition:background .3s,color .3s,border-color .3s}
+.ptab img{width:40px;height:40px;object-fit:cover}
+.ptab[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ppanel{display:none;animation:fadeup .6s var(--ease)}
+.ppanel.is-on{display:block}
+@keyframes fadeup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.pbanner{position:relative;height:clamp(200px,28vw,360px);overflow:hidden;margin-bottom:28px}
+.pbanner img{width:100%;height:100%;object-fit:cover}
+.pbanner::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,rgba(11,31,58,.85),rgba(11,31,58,.1) 70%)}
+.pbanner div{position:absolute;left:clamp(20px,3vw,44px);bottom:clamp(20px,3vw,40px);z-index:1;color:#fff}
+.pbanner b{display:block;font-family:var(--f-big);font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1}
+.pbanner span{font-family:var(--f-th);font-size:18px;opacity:.9}
+.pcards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pcards--2{grid-template-columns:1fr 1fr;max-width:980px}
+.pcard .fit{font-family:var(--f-th);font-size:16px;color:var(--text-dim);margin-top:-4px}
+.pcard{border:1px solid var(--line);padding:clamp(24px,2.6vw,38px);display:flex;flex-direction:column;gap:10px;background:#fff;transition:transform .4s var(--ease),box-shadow .4s}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px rgba(11,31,58,.35)}
+.pcard--hi{background:var(--navy);border-color:var(--navy)}
+.pcard .lvl{font-family:var(--f-mono);font-size:14px;letter-spacing:.14em;color:var(--text-dim)}
+.pcard .amt{font-family:var(--f-big);font-size:clamp(48px,4.4vw,72px);line-height:1}
+.pcard .mo{font-family:var(--f-th);font-size:17px;color:var(--text-dim)}
+.pcard ul{list-style:none;margin:8px 0 14px;flex:1}
+.pcard li{padding:9px 0;border-top:1px solid var(--line);font-size:17px}
+.pcard li::before{content:"✓  ";color:var(--accent)}
+.pcard .btn{width:100%}
+.pnote{margin-top:18px;font-size:16px;color:var(--text-dim)}
+/* การ์ดเครื่องมือ */
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tool{display:flex;flex-direction:column;gap:14px;padding:28px;border:1px solid var(--line);background:#fff;text-decoration:none;color:var(--ink);transition:transform .4s var(--ease),border-color .3s,box-shadow .4s}
+.tool:hover{transform:translateY(-6px);border-color:var(--navy);box-shadow:0 24px 50px -24px rgba(11,31,58,.3)}
+.tool__ico{width:56px;height:56px;display:grid;place-items:center;background:var(--navy)}
+.tool__ico img{width:28px;height:28px;filter:brightness(0) invert(1)}
+.tool h3{font-family:var(--f-th);font-weight:600;font-size:22px}
+.tool p{color:var(--text-dim);font-size:17px}
+.tool span{margin-top:auto;font-family:var(--f-mono);font-weight:700;font-size:14px;letter-spacing:.12em;color:var(--navy)}
+/* เส้นทาง 6 ขั้น */
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:j}
+.jcard{position:relative;overflow:hidden;aspect-ratio:4/3;color:#fff}
+.jcard img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.jcard:hover img{transform:scale(1.07)}
+.jcard::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,13,26,.92),rgba(5,13,26,.15) 60%)}
+.jcard div{position:absolute;left:22px;right:22px;bottom:20px;z-index:1}
+.jcard b{display:block;font-family:var(--f-big);font-weight:400;font-size:clamp(36px,3vw,48px);line-height:1}
+.jcard span{font-family:var(--f-th);font-size:17px;opacity:.9}
+.jcard i{position:absolute;top:16px;left:16px;z-index:1;font-style:normal;font-family:var(--f-mono);font-weight:700;font-size:13px;background:#fff;color:var(--navy);padding:5px 9px}
+/* แบบร้าน: จุดเด่น 3 ภาพ */
+.feat3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feat3 figure img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:14px}
+.feat3 h3{font-family:var(--f-th);font-weight:600;font-size:22px}
+.feat3 p{color:var(--text-dim);font-size:17px}
+.videoph{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--navy)}
+.videoph img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.videoph button{position:absolute;inset:0;margin:auto;width:92px;height:92px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:28px;cursor:pointer;box-shadow:0 0 0 14px rgba(255,255,255,.18);transition:transform .3s}
+.videoph button:hover{transform:scale(1.08)}
+.videoph small{position:absolute;left:18px;bottom:14px;color:#fff;font-family:var(--f-mono);font-size:13px;letter-spacing:.12em}
+.foot__wa{display:flex;gap:12px;flex-wrap:wrap;padding-top:40px}
+.foot__wa .btn{font-size:18px}
+.lead3{font-family:var(--f-th);font-weight:600;font-size:clamp(22px,2vw,30px);line-height:1.45;max-width:34ch;margin-bottom:28px}
+.pick__btn{position:absolute;left:20px;bottom:20px;z-index:1;font-family:var(--f-mono);font-weight:700;font-size:13px;letter-spacing:.1em;background:#fff;color:var(--navy);padding:9px 12px}
+.picks--btn .pick__txt{bottom:64px}
+.picks--btn .pick__go{display:none}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-family:var(--f-th);font-size:16px;color:var(--text-dim)}
+.trust span::before{content:"✓ ";color:#8FB0FF}
+.th-h1{font-family:var(--f-th)!important;font-weight:700!important;text-transform:none!important;line-height:1.15!important;letter-spacing:-.01em!important}
+@media (max-width:1000px){.pcards,.tools,.journey,.feat3{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.foot__cols>div:nth-child(2),.foot__cols>div:nth-child(3){display:none}.foot__big{font-size:40px}.foot__wa .btn{width:100%;font-size:15px;letter-spacing:.04em}.pcards--2{grid-template-columns:1fr}.hero h1.th-h1{font-size:44px!important}}
+@media (max-width:640px){.pcards,.tools,.journey,.feat3{grid-template-columns:1fr}.ptab{font-size:15px;padding:8px 14px 8px 8px}.ptab img{width:32px;height:32px}.phero .hero__cta .btn{width:100%}}
+.demo-note{font-family:var(--f-th);font-size:14px;color:rgba(255,255,255,.7);padding:0 var(--gutter) 18px}</style>
+</head>
+<body>
+
+<!-- ============ HERO (navy) ============ -->
+<header class="hero dark" id="top">
+  <nav class="nav wrap">
+    <a href="#top" class="logo"><img src="/mockup/media/web/logo.webp" alt="" width="44" height="44">CHAPTER99</a>
+    <div class="nav__right">
+      <div class="nav__links">
+        <a href="/mockup/v3/shop.html">แบบร้าน</a><a href="/mockup/v3/toolkit.html">เครื่องมือฟรี</a><a href="/mockup/v3/how.html">วิธีทำงาน</a><a href="/mockup/v3/pricing.html">แพ็กเกจ</a>
+      </div>
+      <a href="#contact" class="btn btn--line">คุยกับเรา <span class="arr">↗</span></a>
+      <button class="toggle" id="toggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="hero__top wrap">
+    <div>
+      <span class="tag">Chapter99 · For Thai businesses in Australia</span>
+      <h1 class="big th-h1" style="margin-top:22px">คุณดูแลลูกค้า<br>เราดูแลเรื่อง<br>ออนไลน์ให้</h1>
+    </div>
+    <div class="hero__side">
+      <p class="th-lead">ไม่ต้องตอบแชทจองคิวทั้งวัน<br>ไม่ต้องเก่งคอม</p>
+      <p>เว็บไซต์สวย ระบบจองคิว เมนูออนไลน์ และเครื่องมือช่วยจัดการร้าน — เราช่วยตั้งค่าให้ครับ</p>
+      <div class="hero__cta">
+        <a href="/mockup/v3/pricing.html" class="btn btn--solid">ดูราคา · เริ่มต้น $199 →</a>
+        <a href="/business-toolkit" class="btn btn--ghost">ลองเครื่องมือฟรี</a>
+      </div>
+      <div class="trust"><span>คุยภาษาไทย</span><span>ดูแลร้านในออสเตรเลีย</span><span>ร้านเป็นเจ้าของข้อมูล</span></div>
+      
+    </div>
+  </div>
+
+  <!-- แถบรูปผลงาน -->
+  <div class="strip-ctrl" aria-label="เลื่อนผลงาน"><button data-dir="-1" aria-label="ก่อนหน้า">←</button><button data-dir="1" aria-label="ถัดไป">→</button></div>
+  <div class="strip" id="work">
+    <a class="work" href="/work"><div class="ph">[ DEMO ]</div><img class="shot" src="/mockup/media/web/work-princess.webp" alt="ตัวอย่างเว็บร้านนวด (demo)" loading="lazy" onerror="this.remove()"><div class="meta"><b>ตัวอย่างเว็บร้านนวด</b><span>DEMO · ดีไซน์ตัวอย่าง</span></div></a>
+    <a class="work" href="/work"><div class="ph">[ DEMO ]</div><img class="shot" src="/mockup/media/web/work-thaisabey.webp" alt="ตัวอย่างเว็บสปา (demo)" loading="lazy" onerror="this.remove()"><div class="meta"><b>ตัวอย่างเว็บสปา</b><span>DEMO · ดีไซน์ตัวอย่าง</span></div></a>
+    <a class="work" href="/work"><div class="ph">[ DEMO ]</div><img class="shot" src="/mockup/media/web/work-thaiaus.webp" alt="ตัวอย่างหน้าจอแอป (demo)" loading="lazy" onerror="this.remove()"><div class="meta"><b>ตัวอย่างหน้าจอแอป</b><span>DEMO · ดีไซน์ตัวอย่าง</span></div></a>
+    <a class="work" href="/work"><div class="ph">[ DEMO ]</div><img class="shot" src="/mockup/media/web/work-food.webp" alt="ถ่ายภาพอาหารไทย" loading="lazy" onerror="this.remove()"><div class="meta"><b>ตัวอย่างภาพอาหาร</b><span>DEMO · ภาพตัวอย่าง</span></div></a>
+    <a class="work work--you" href="#contact"><span class="tag" style="color:var(--navy)">Next</span><span class="big">ร้าน<br>ของคุณ?</span><span style="font-family:var(--f-th);font-weight:500;font-size:18px">เริ่มคุยกันเลย →</span></a>
+  </div>
+  <p class="demo-note">* ภาพในแถบนี้เป็นดีไซน์ตัวอย่าง (demo) ไม่ใช่ผลงานลูกค้าจริง</p>
+  <div class="strip-progress" aria-hidden="true"><i id="stripBar"></i></div>
+</header>
+<div class="cursor" id="cursor" aria-hidden="true">ลาก</div>
+
+
+<!-- ============ 1) ร้านคุณแบบไหน (ภาพนำ) ============ -->
+<section class="sec wrap" id="solutions">
+  <div class="sec__head"><h2 class="big rv">Your shop</h2><p>เลือกแบบร้านของคุณ</p></div>
+  <div class="picks">
+    <a class="pick rv" href="/massage"><img src="/mockup/media/web/sol-massage.webp" alt="" loading="lazy"><div class="pick__txt"><h3>นวด / สปา</h3><p>ลูกค้าจองได้เอง</p></div><span class="pick__go">→</span></a>
+    <a class="pick rv" href="/restaurants"><img src="/mockup/media/web/sol-cafe.webp" alt="" loading="lazy"><div class="pick__txt"><h3>ร้านอาหาร / คาเฟ่</h3><p>เมนูสวย สั่งง่าย</p></div><span class="pick__go">→</span></a>
+    <a class="pick rv" href="/beauty"><img src="/mockup/media/web/sol-beauty.webp" alt="" loading="lazy"><div class="pick__txt"><h3>ความงาม</h3><p>โชว์ผลงาน นัดง่าย</p></div><span class="pick__go">→</span></a>
+    <a class="pick rv" href="/cleaning"><img src="/mockup/media/web/sol-clean.webp" alt="" loading="lazy"><div class="pick__txt"><h3>ทำความสะอาด</h3><p>ขอราคาออนไลน์</p></div><span class="pick__go">→</span></a>
+  </div>
+</section>
+
+<!-- ============ 2) 3 ขั้นง่าย ๆ (ภาพนำ) ============ -->
+<section class="sec wrap mist" id="how">
+  <div class="sec__head"><h2 class="big rv">3 steps</h2><p>ไม่ต้องรู้เรื่องเทคนิค</p></div>
+  <div class="ssteps">
+    <div class="sstep rv"><div class="sstep__img"><img src="/mockup/media/web/sol-other.webp" alt="" loading="lazy"><span>01</span></div><h3>คุยกัน</h3><p>เล่าเรื่องร้านให้เราฟัง</p></div>
+    <div class="sstep rv"><div class="sstep__img"><img src="/mockup/media/web/work-food.webp" alt="" loading="lazy"><span>02</span></div><h3>เราทำให้</h3><p>ภาพ เว็บ ระบบจอง</p></div>
+    <div class="sstep rv"><div class="sstep__img"><img src="/mockup/media/web/work-thaiaus.webp" alt="" loading="lazy"><span>03</span></div><h3>ร้านพร้อมขาย</h3><p>ลูกค้าหาเจอ จองได้</p></div>
+  </div>
+</section>
+
+<!-- ============ 3) แพ็กเกจ (สั้น) ============ -->
+<section class="sec wrap" id="pricing">
+  <div class="sec__head"><h2 class="big rv">Packages</h2><p>2 แพ็กเกจ เลือกง่าย</p></div>
+  <div class="pcards pcards--2"><div class="pcard"><span class="lvl">STARTER · อยากมีเว็บไซต์</span><span class="amt">A$199</span><span class="mo">ค่าตั้งค่าครั้งแรก + A$19/เดือน</span><ul><li>เว็บไซต์มือถือ + ข้อมูลร้าน</li><li>บริการ / เมนู / ราคา</li><li>เหมาะกับร้านเปิดใหม่ ร้านเล็ก</li></ul><a href="/mockup/v3/pricing.html#massage" class="btn btn--ghost">ดูแพ็ก Starter →</a></div><div class="pcard pcard--hi dark"><span class="lvl">PROFESSIONAL · อยากลดงานหน้าร้าน</span><span class="amt">A$499</span><span class="mo">ค่าตั้งค่าครั้งแรก + A$49/เดือน</span><ul><li>ทุกอย่างใน Starter</li><li>ระบบจองคิว · สั่งรับที่ร้านอยู่ในแพ็ก Order</li><li>เหมาะกับร้านที่งานเยอะ</li></ul><a href="/mockup/v3/pricing.html#massage" class="btn btn--solid">ดูแพ็ก Professional →</a></div></div>
+  <div class="tiers__foot"><span>ภาพถ่าย · วิดีโอ · Square = บริการเสริม</span><a href="/mockup/v3/pricing.html" class="btn btn--line">ดูรายละเอียดแพ็กเกจ →</a></div>
+</section>
+
+<!-- ============ CTA ใหญ่ ============ -->
+<section class="cta-big dark" id="contact">
+  <h2 class="big rv">เริ่มจากเครื่องมือฟรี<br>แล้วค่อยคุยเรื่องระบบ</h2>
+  <div>
+    <p class="th">พร้อมเริ่มหรือยัง?</p>
+    <p>ลองเครื่องมือฟรีก่อน แล้วค่อยส่งอีเมลคุยกัน</p>
+    <a href="/business-toolkit" class="btn btn--solid">เริ่มใช้เครื่องมือฟรี →</a>
+    <a href="mailto:chapter99solutions@gmail.com?subject=Chapter99%20Business%20Audit" class="btn btn--ghost" style="margin-top:12px">ส่งอีเมล Business Audit</a>
+    <a class="inbox-link" href="https://m.me/61586534972406" target="_blank" rel="noopener">หรือทัก Inbox Facebook</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot dark">
+  <div class="wrap"><h2 class="big foot__big">Better shops start with a clearer direction.</h2></div>
+  <div class="foot__wa wrap"><a class="btn btn--solid" href="https://wa.me/61452044382">💬 ทัก WhatsApp 0452 044 382</a><a class="btn btn--line" href="https://m.me/61586534972406">Inbox Facebook</a></div>
+  <div class="foot__cols wrap">
+    <div><span class="logo"><img src="/mockup/media/web/logo.webp" alt="" width="44" height="44">CHAPTER99</span><p style="color:var(--text-dim);margin-top:14px;line-height:1.7;max-width:30ch">ระบบออนไลน์สำหรับธุรกิจไทยในออสเตรเลีย · Sydney</p></div>
+    <div><h4>สำรวจ</h4><a href="/business-toolkit">เครื่องมือฟรี</a><a href="/pricing">แพ็กเกจ</a><a href="/work">ผลงาน</a><a href="/about">เกี่ยวกับเรา</a></div>
+    <div><h4>บริการ</h4><a href="#">เว็บไซต์</a><a href="#">ระบบจองคิว</a><a href="#">เมนูดิจิทัล</a><a href="#">ถ่ายภาพ</a></div>
+    <div><h4>ติดต่อ</h4><a href="tel:+61452044382"><img class="ico" src="/mockup/media/icons8-call-50.png" alt="" width="24" height="24" loading="lazy" onerror="this.remove()">0452 044 382</a><a href="https://wa.me/61452044382"><img class="ico" src="/mockup/media/icons8-whatsapp-50.png" alt="" width="24" height="24" loading="lazy" onerror="this.remove()">WhatsApp</a><a href="mailto:chapter99solutions@gmail.com"><img class="ico" src="/mockup/media/icons8-email-50.png" alt="" width="24" height="24" loading="lazy" onerror="this.remove()">Email</a><a href="https://m.me/61586534972406" target="_blank" rel="noopener"><img class="ico" src="/mockup/media/icons8-chat-bubble-50.png" alt="" width="24" height="24" loading="lazy" onerror="this.remove()">Inbox Facebook</a><a href="#"><img class="ico" src="/mockup/media/icons8-location-50.png" alt="" width="24" height="24" loading="lazy" onerror="this.remove()">Sydney, NSW</a></div>
+  </div>
+  <div class="foot__bar wrap"><span>© 2026 Chapter99</span><span><a href="/legal/privacy" style="text-decoration:none">Privacy Policy</a> · <a href="/legal/terms" style="text-decoration:none">Terms</a></span></div>
+</footer>
+
+<!-- Mobile menu -->
+<div class="mmenu dark" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true" inert>
+  <a href="#solutions" style="--i:0">แบบร้าน</a><a href="/business-toolkit" style="--i:1">เครื่องมือฟรี</a><a href="#how" style="--i:2">วิธีทำงาน</a><a href="/pricing" style="--i:3">แพ็กเกจ</a><a href="#contact" style="--i:4">คุยกับเรา →</a>
+</div>
+
+<script>
+// ===== Mobile menu: เปิด/ปิด, Esc, คลิกลิงก์แล้วปิด, ปิดอัตโนมัติเมื่อจอ ≥901px =====
+(function(){
+  const t=document.getElementById('toggle'),m=document.getElementById('mobileMenu');
+  function set(open){
+    t.classList.toggle('is-active',open);m.classList.toggle('is-open',open);
+    t.setAttribute('aria-expanded',open);t.setAttribute('aria-label',open?'Close menu':'Open menu');
+    m.setAttribute('aria-hidden',!open);open?m.removeAttribute('inert'):m.setAttribute('inert','');
+    document.body.classList.toggle('menu-open',open);
+  }
+  t.addEventListener('click',()=>set(!m.classList.contains('is-open')));
+  m.addEventListener('click',e=>{if(e.target===m||e.target.tagName==='A')set(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+  matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches)set(false)});
+})();
+// ===== แถบผลงาน: ปุ่มเลื่อนซ้าย/ขวา =====
+document.querySelectorAll('.strip-ctrl button').forEach(b=>b.addEventListener('click',()=>{
+  const s=document.getElementById('work');s.scrollBy({left:+b.dataset.dir*(s.firstElementChild.offsetWidth+16),behavior:'smooth'});
+}));
+// ===== FAQ: เปิดได้ทีละข้อ =====
+document.querySelectorAll('.qa details').forEach(d=>d.addEventListener('toggle',()=>{
+  if(d.open)document.querySelectorAll('.qa details').forEach(o=>{if(o!==d)o.open=false});
+}));
+// ===== Scroll reveal: ค่อย ๆ โผล่เมื่อเลื่อนมาถึง (ถ้าไม่มี IntersectionObserver ให้แสดงทันที) =====
+(function(){
+  const els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  els.forEach(e=>io.observe(e));
+})();
+
+// ===== ผลงาน: เอียง 3D + แสงสะท้อนตามเมาส์ =====
+(function(){
+  const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  document.querySelectorAll('.work').forEach(w=>{
+    const g=document.createElement('span');g.className='glare';w.appendChild(g);
+    if(!fine||reduce)return;
+    w.addEventListener('mousemove',e=>{
+      const r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      w.style.transform=`rotateY(${(x-.5)*14}deg) rotateX(${(.5-y)*14}deg) translateZ(20px)`;
+      w.style.setProperty('--gx',x*100+'%');w.style.setProperty('--gy',y*100+'%');
+    });
+    w.addEventListener('mouseleave',()=>{w.style.transform=''});
+  });
+  // ===== เคอร์เซอร์วงกลม + ลากเพื่อเลื่อน =====
+  const s=document.getElementById('work'),c=document.getElementById('cursor'),bar=document.getElementById('stripBar');
+  const upd=()=>{const max=s.scrollWidth-s.clientWidth;bar.style.transform=`scaleX(${max>0?Math.max(.08,(s.scrollLeft+s.clientWidth)/s.scrollWidth):1})`};
+  s.addEventListener('scroll',upd,{passive:true});upd();
+  if(!fine)return;
+  let down=false,sx=0,sl=0,moved=false;
+  s.addEventListener('mouseenter',()=>c.classList.add('show'));
+  s.addEventListener('mouseleave',()=>{c.classList.remove('show');down=false;s.classList.remove('dragging')});
+  s.addEventListener('mousemove',e=>{
+    c.style.left=e.clientX+'px';c.style.top=e.clientY+'px';
+    c.textContent=e.target.closest('.work')?'ดู':'ลาก';
+    if(down){const dx=e.clientX-sx;if(Math.abs(dx)>4)moved=true;s.scrollLeft=sl-dx}
+  });
+  s.addEventListener('mousedown',e=>{down=true;moved=false;sx=e.clientX;sl=s.scrollLeft;s.classList.add('dragging');c.classList.add('press');e.preventDefault()});
+  window.addEventListener('mouseup',()=>{down=false;s.classList.remove('dragging');c.classList.remove('press')});
+  s.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation()}},true); // ลากแล้วไม่นับเป็นคลิก
+})();
+// ===== คลิก: ripple ในปุ่ม/การ์ด + วงแหวนตรงจุดคลิก =====
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  document.addEventListener('pointerdown',e=>{
+    const ring=document.createElement('span');ring.className='click-ring';
+    ring.style.left=e.clientX+'px';ring.style.top=e.clientY+'px';document.body.appendChild(ring);
+    ring.addEventListener('animationend',()=>ring.remove());
+    const t=e.target.closest('.btn,.work,.nav__links a,.qa summary,.rows a');if(!t)return;
+    const r=t.getBoundingClientRect(),d=Math.max(r.width,r.height)*2.2,rp=document.createElement('span');
+    rp.className='ripple';rp.style.width=rp.style.height=d+'px';
+    rp.style.left=(e.clientX-r.left-d/2)+'px';rp.style.top=(e.clientY-r.top-d/2)+'px';
+    t.appendChild(rp);rp.addEventListener('animationend',()=>rp.remove());
+  });
+})();
+
+// ===== โซลูชัน: ภาพตัวอย่างลอยตามเมาส์ (preload ภาพไว้ก่อน) =====
+(function(){
+  const pv=document.getElementById('solPreview');if(!pv||!matchMedia('(hover:hover)').matches)return;
+  const im=pv.querySelector('img');
+  document.querySelectorAll('.rows a[data-img]').forEach(a=>{
+    new Image().src=a.dataset.img;
+    a.addEventListener('mouseenter',()=>{im.src=a.dataset.img;pv.classList.add('show')});
+    a.addEventListener('mouseleave',()=>pv.classList.remove('show'));
+    a.addEventListener('mousemove',e=>{pv.style.left=(e.clientX+190)+'px';pv.style.top=e.clientY+'px'});
+  });
+})();
+/* Test cases (ลูกเล่นใหม่):
+   A) Hover การ์ดผลงาน → การ์ดเอียงตามเมาส์, การ์ดอื่นจาง, ข้อความ "ดูผลงาน →" โผล่
+   B) ลากเมาส์ในแถบผลงาน → #work.scrollLeft เปลี่ยน, แถบ progress ยาวขึ้น, ไม่เปิดลิงก์
+   C) คลิกปุ่มใดก็ได้ → มี .ripple ในปุ่ม และ .click-ring ที่จุดคลิก แล้วหายเองหลัง ~0.7 วิ */
+/* Test cases:
+   0) Hover เมนู → สีเปลี่ยนเป็นฟ้าอ่อน + เส้นใต้วิ่ง; Hover "คุยกับเรา" → พื้นขาวกวาด ตัวอักษรกรมท่า
+   1) จอ <900px กด hamburger → #mobileMenu มี class is-open, กด Esc → ปิด
+   2) กดปุ่ม → ที่แถบผลงาน → #work.scrollLeft เพิ่มขึ้น
+   3) เปิด FAQ ข้อ 2 → ข้อ 1 ต้องปิดอัตโนมัติ (มี details[open] แค่ 1 อัน)
+   4) document.documentElement.scrollWidth === innerWidth (ไม่มี scroll แนวนอน) */
+</script>
+</body>
+</html>

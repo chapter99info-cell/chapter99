@@ -60,8 +60,8 @@ const restaurantTiers: PricingTier[] = withCta(
       return {
         ...tier,
         description: {
-          th: 'Setup A$499 · ร้านอาหาร — จองโต๊ะ/สั่ง ใบเสร็จ งานประจำวัน',
-          en: 'Setup A$499 · Restaurants — booking/order, receipts, daily ops',
+          th: 'Setup A$499 · ร้านอาหาร — ใบเสร็จ งานประจำวัน · สั่งรับที่ร้านอยู่ในแพ็ก Order',
+          en: 'Setup A$499 · Restaurants — receipts, daily ops · pickup ordering is in the Order package',
         },
       };
     }
@@ -138,8 +138,8 @@ export const pricePacks: {
       en: 'Restaurant package rates',
     },
     sub: {
-      th: 'เว็บ Front+Back สำหรับร้านอาหาร — เมนู จองหรือสั่ง ใบเสร็จ และงานประจำวัน',
-      en: 'Web Front+Back for restaurants — menu, booking or order, receipts and daily operations.',
+      th: 'เว็บ Front+Back สำหรับร้านอาหาร — เมนู ใบเสร็จ และงานประจำวัน · สั่งรับที่ร้านอยู่ในแพ็ก Order',
+      en: 'Web Front+Back for restaurants — menu, receipts and daily operations. Pickup ordering is in the Order package.',
     },
     note: {
       th: 'งานถ่ายอาหารคิดแยกตามเวลาที่จ้าง ดูแท็บช่างภาพ — ไม่รวมปนในค่าเว็บอัตโนมัติ',

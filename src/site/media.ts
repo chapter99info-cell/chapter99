@@ -11,8 +11,9 @@ const gemini = (n: number) => `${PHOTO}/Gemini_Generated_Image_%20(${n}).png`;
 export const siteMedia = {
   logo: `${LEGACY_PHOTO}/Logo/Chapter99_st.png`,
   hero: `${PHOTO}/massa01.png`,
-  massage: gemini(24),
-  restaurant: `${PHOTO}/food01.jpg`,
+  massage: '/marketing/hq/massage-reception.webp',
+  restaurant: '/marketing/hq/restaurant-interior.webp',
+  salon: '/marketing/hq/salon-interior.webp',
   photography: gemini(8),
   booking: gemini(21),
   system: gemini(20),

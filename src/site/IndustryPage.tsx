@@ -1,6 +1,7 @@
-import { Link } from 'react-router-dom';
-import type { ReactNode } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { useEffect, type ReactNode } from 'react';
 import { useTranslation } from '../cinematic/i18n/LanguageContext';
+import { setSeo } from '../lib/seo';
 import { SiteLayout } from './SiteLayout';
 import { siteContact } from './media';
 import { RING_STEPS, StageRing } from './StageRing';
@@ -30,7 +31,17 @@ export function IndustryPage({ content }: { content: IndustryContent }) {
 }
 
 function IndustryInner({ content }: { content: IndustryContent }) {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const description = t(content.lead).slice(0, 160)
+    setSeo({
+      title: `${t(content.title)} | Chapter99`,
+      description,
+      path: pathname,
+      lang,
+    })
+  }, [content, lang, pathname, t])
   return (
     <main className="home-v2 industry-v2">
         <section className="v2-notice" role="note">
