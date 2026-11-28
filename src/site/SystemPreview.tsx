@@ -14,9 +14,9 @@ const copy: Record<PreviewKind, { brand: { th: string; en: string }; rows: { tim
   restaurant: {
     brand: { th: 'ธุรกิจตัวอย่าง · ร้านอาหาร', en: 'Sample shop · Restaurant' },
     rows: [
-      { time: '11:30', name: { th: 'จองโต๊ะ 4 ที่', en: 'Table for 4' }, status: { th: 'ยืนยันแล้ว', en: 'Confirmed' } },
+      { time: '11:30', name: { th: 'สั่งรับที่ร้าน · แพ็ก Order', en: 'Pickup · Order package' }, status: { th: 'ยืนยันแล้ว', en: 'Confirmed' } },
       { time: '12:00', name: { th: 'สั่งกลับบ้าน', en: 'Takeaway' }, status: { th: 'กำลังทำ', en: 'In kitchen' } },
-      { time: '18:30', name: { th: 'จองโต๊ะ 2 ที่', en: 'Table for 2' }, status: { th: 'รอตรวจ', en: 'Pending' } },
+      { time: '18:30', name: { th: 'ออเดอร์รับที่ร้าน', en: 'Pickup order' }, status: { th: 'รอตรวจ', en: 'Pending' } },
     ],
   },
   beauty: {

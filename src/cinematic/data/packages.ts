@@ -326,8 +326,8 @@ export const industries = [
     num: '02 · RESTAURANT',
     title: { th: 'ร้านอาหาร', en: 'Restaurants' },
     body: {
-      th: 'โฟกัส: ค้นหา → เมนู / บริการ → จองหรือสั่ง → ชำระเงิน → งานประจำวัน',
-      en: 'Focus: find → menu / services → booking or order → payment → daily operation.',
+      th: 'โฟกัส: ค้นหา → เมนู → สั่งรับที่ร้าน (แพ็ก Order) → ชำระเงิน → งานประจำวัน',
+      en: 'Focus: find → menu → pickup ordering (Order package) → payment → daily operation.',
     },
     href: '/restaurants',
     cta: { th: 'ดูหน้าร้านอาหาร', en: 'See restaurant page' },

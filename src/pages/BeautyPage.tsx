@@ -6,7 +6,7 @@ export function BeautyPage() {
     <IndustryPage
       content={{
         kind: 'beauty',
-        photo: siteMedia.booking,
+        photo: siteMedia.salon,
         photoAlt: { th: 'ภาพแนวคิดร้านความงาม', en: 'Concept beauty salon photo' },
         photoNote: { th: 'ภาพแนวคิด ไม่ใช่ผลงานลูกค้าร้านความงามจริง', en: 'Concept photo — not a proven beauty client case.' },
         eyebrow: { th: 'สำหรับร้านขนตาและความงามในออสเตรเลีย', en: 'For Thai eyelash and beauty businesses in Australia' },

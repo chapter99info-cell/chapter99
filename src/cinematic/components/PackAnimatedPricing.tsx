@@ -89,8 +89,8 @@ export function PackAnimatedPricing({ packId = 'catalog', tiers, heading, subhea
         })
       : packId === 'restaurant'
         ? t({
-            th: 'ปรับ workflow ให้ร้านอาหาร: เมนู จอง/สั่ง และใบเสร็จ — ราคาจริงยังอ้าง Product Catalog',
-            en: 'Restaurant workflow: menu, booking/order and receipts — quotes still come from the Product Catalog.',
+            th: 'ปรับ workflow ให้ร้านอาหาร: เมนู ใบเสร็จ และสั่งรับที่ร้านในแพ็ก Order — ราคาจริงยังอ้าง Product Catalog',
+            en: 'Restaurant workflow: menu, receipts, and pickup ordering in the Order package — quotes still come from the Product Catalog.',
           })
         : undefined;
 

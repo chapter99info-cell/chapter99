@@ -753,6 +753,11 @@
   gap: 4px;
   flex: 1;
 }
+.home-v7 .shop-note {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted, #6b7280);
+}
 .home-v7 .shop h3 {
   display: flex;
   align-items: center;

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { CONTACT_EMAIL } from '../data/pricing'
+import { setSeo } from '../lib/seo'
 import { useTranslation } from '../cinematic/i18n/LanguageContext'
 import { SiteLayout } from '../site/SiteLayout'
 import type { Bilingual } from '../cinematic/i18n/types'
@@ -28,7 +29,7 @@ export function ContactPage() {
 }
 
 function ContactInner() {
-  const { t } = useTranslation()
+  const { t, lang } = useTranslation()
   const [params] = useSearchParams()
   const [status, setStatus] = useState('')
   const [error, setError] = useState('')
@@ -47,6 +48,18 @@ function ContactInner() {
     const nextNeed = params.get('need')
     if (nextNeed && needs.some((n) => n.id === nextNeed)) setNeed(nextNeed)
   }, [params])
+
+  useEffect(() => {
+    setSeo({
+      title: t({ th: 'ติดต่อ Chapter99 ซิดนีย์', en: 'Contact Chapter99 Sydney' }),
+      description: t({
+        th: 'เล่าประเภทร้านและงานที่ต้องการ ติดต่อ Chapter99 ที่ chapter99solutions@gmail.com',
+        en: 'Tell Chapter99 your shop type and the work you need. Email chapter99solutions@gmail.com.',
+      }),
+      path: '/contact',
+      lang,
+    })
+  }, [t, lang])
 
   const kindLabel = useMemo(() => t(kinds.find((k) => k.id === kind)?.label ?? kind), [kind, t])
   const needLabel = useMemo(() => t(needs.find((n) => n.id === need)?.label ?? need), [need, t])
