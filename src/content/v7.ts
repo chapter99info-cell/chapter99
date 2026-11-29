@@ -44,20 +44,20 @@ export const v7Copy = {
     {
       title: 'เรียกรถ',
       tag: 'Uber · จองผ่านมือถือ · ภาพตัวอย่าง',
-      src: '/marketing/hq/ride-booking.webp',
-      alt: 'ภาพตัวอย่างคนจองรถผ่านมือถือ ไม่ใช่ร้านลูกค้า',
+      src: '/marketing/hq/ride-seat.webp',
+      alt: 'ภาพตัวอย่างผู้โดยสารในรถ ไม่ใช่ร้านลูกค้า',
     },
     {
       title: 'ย้ายบ้าน',
-      tag: 'ขนของ · ภาพตัวอย่าง',
-      src: '/marketing/hq/moving-boxes.webp',
-      alt: 'ภาพตัวอย่างกระเป๋าและกล่องย้ายบ้าน ไม่ใช่ร้านลูกค้า',
+      tag: 'รถตู้ขนของ · ภาพตัวอย่าง',
+      src: '/marketing/hq/moving-van.webp',
+      alt: 'ภาพตัวอย่างห้องที่ย้ายของและจองรถตู้ ไม่ใช่ร้านลูกค้า',
     },
     {
       title: 'ร้านทำเล็บ',
       tag: 'นัดคิวทำเล็บ · ภาพตัวอย่าง',
-      src: '/marketing/hq/nail-booking.webp',
-      alt: 'ภาพตัวอย่างลูกค้าจองคิวร้านทำเล็บ ไม่ใช่ร้านลูกค้า',
+      src: '/marketing/hq/nail-salon.webp',
+      alt: 'ภาพตัวอย่างภายในร้านทำเล็บ ไม่ใช่ร้านลูกค้า',
     },
   ],
   stats: {
