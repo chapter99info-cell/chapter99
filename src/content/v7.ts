@@ -41,6 +41,24 @@ export const v7Copy = {
       src: '/mockup/media/web/work-food.webp',
       alt: 'ถ่ายภาพอาหารไทย',
     },
+    {
+      title: 'เรียกรถ',
+      tag: 'Uber · จองผ่านมือถือ · ภาพตัวอย่าง',
+      src: '/marketing/hq/ride-booking.webp',
+      alt: 'ภาพตัวอย่างคนจองรถผ่านมือถือ ไม่ใช่ร้านลูกค้า',
+    },
+    {
+      title: 'ย้ายบ้าน',
+      tag: 'ขนของ · ภาพตัวอย่าง',
+      src: '/marketing/hq/moving-boxes.webp',
+      alt: 'ภาพตัวอย่างกระเป๋าและกล่องย้ายบ้าน ไม่ใช่ร้านลูกค้า',
+    },
+    {
+      title: 'ร้านทำเล็บ',
+      tag: 'นัดคิวทำเล็บ · ภาพตัวอย่าง',
+      src: '/marketing/hq/nail-booking.webp',
+      alt: 'ภาพตัวอย่างลูกค้าจองคิวร้านทำเล็บ ไม่ใช่ร้านลูกค้า',
+    },
   ],
   stats: {
     enabled: true,
