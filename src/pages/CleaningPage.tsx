@@ -1,12 +1,11 @@
 import { IndustryPage } from '../site/IndustryPage'
-import { siteMedia } from '../site/media'
 
 export function CleaningPage() {
   return (
     <IndustryPage
       content={{
         kind: 'cleaning',
-        photo: siteMedia.system,
+        photo: '/mockup/media/web/sol-clean.webp',
         photoAlt: { th: 'ภาพแนวคิดธุรกิจทำความสะอาด', en: 'Concept cleaning business photo' },
         photoNote: { th: 'ภาพแนวคิด ไม่ใช่หลักฐานทีมทำความสะอาดของ Chapter99', en: 'Concept photo — not a Chapter99 cleaning crew photo.' },
         eyebrow: { th: 'สำหรับธุรกิจทำความสะอาดในออสเตรเลีย', en: 'For Thai cleaning businesses in Australia' },
